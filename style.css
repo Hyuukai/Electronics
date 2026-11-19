@@ -1,0 +1,545 @@
+/* ESTRUCTURA GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wrap {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* BARRA DE NAVEGACIÓN */
+header {
+    background-color: #111111;
+    border: 1px solid #333333;
+    border-radius: 20px;
+    margin: 12px 16px 0;
+    position: sticky;
+    top: 12px;
+    z-index: 10;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    padding: 15px 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 10px;
+    margin-left: 0;
+    margin-right: auto;
+}
+header .wrap {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0 20px;
+}
+.logo img {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.logo span {
+    color: #aaaaaa;
+}
+
+nav ul {
+    display: flex;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 8px 14px;
+    color: #bbbbbb;
+    font-size: 14px;
+    border-radius: 20px;
+}
+
+nav a:hover {
+    color: white;
+    background-color: #292929;
+}
+
+/* PORTADA */
+.portada {
+    padding: 72px 0 56px;
+}
+
+.portada-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    align-items: center;
+    gap: 40px;
+    min-height: 410px;
+}
+
+.subtitulo {
+    font-size: 13px;
+    font-weight: bold;
+    color: #e3a081;
+    letter-spacing: 2px;
+}
+
+.contenido-portada h1 {
+    font-size: 68px;
+    line-height: 1.05;
+    margin: 14px 0 20px;
+}
+
+.descripcion {
+    font-size: 19px;
+    color: #aaaaaa;
+    margin-bottom: 30px;
+}
+
+.botones {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 12px 18px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.b1 {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.b2 {
+    background-color: #222222;
+    color: #ffffff;
+    border: 1px solid #444444;
+}
+
+.portada-foto {
+    height: 340px;
+    background-color: #111111;
+    border: 1px solid #333333;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.portada-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* CATÁLOGO */
+#catalogo {
+    padding: 56px 0;
+}
+
+h2 {
+    font-size: 40px;
+    margin: 0 0 8px;
+}
+
+.sub {
+    color: #aaaaaa;
+    margin: 0 0 28px;
+}
+
+.catalogo-layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+}
+
+/* MENÚ LATERAL DE FILTROS */
+.filtros {
+    background-color: #191919;
+    border: 1px solid #333333;
+    border-radius: 20px;
+    padding: 8px 18px 20px;
+    color: #cccccc;
+    position: sticky;
+    top: 95px;
+}
+
+.form-filtros details {
+    padding: 14px 0;
+    border-bottom: 1px solid #333333;
+}
+
+.form-filtros details:last-of-type {
+    border-bottom: none;
+}
+
+.form-filtros summary {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.form-filtros summary::-webkit-details-marker {
+    display: none;
+}
+
+.form-filtros summary::after {
+    content: "+";
+    color: #aaaaaa;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.form-filtros details[open] summary::after {
+    content: "−";
+}
+
+.opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+.opciones label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.opciones input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0 2px 0 4px;
+    accent-color: #e3a081;
+    cursor: pointer;
+}
+
+.opciones input[type="range"] {
+    width: 100%;
+    margin: 6px 0 0;
+    accent-color: #e3a081;
+    cursor: pointer;
+}
+
+.texto-precio {
+    color: #cccccc;
+}
+
+.limpiar-filtros {
+    width: 100%;
+    padding: 13px 15px;
+    margin-top: 10px;
+    background-color: #292929;
+    color: #ffffff;
+    border: 1px solid #414141;
+    border-radius: 30px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.limpiar-filtros:hover {
+    background-color: #353535;
+}
+
+/* GRID: TRES PRODUCTOS POR FILA */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* TARJETAS */
+.card {
+    background-color: #191919;
+    border: 1px solid #333333;
+    border-radius: 24px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* MARCO DE LA FOTO Y LÍNEA DIVISORIA */
+.ph {
+    width: 100%;
+    height: 220px;
+    padding: 12px;
+    background-color: #101010;
+    border-bottom: 1px solid #444444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ph img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* ESPECIFICACIONES Y PRECIO */
+.in {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.brand {
+    color: #e3a081;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.sku {
+    font-size: 12px;
+    color: #a3a3a8;
+}
+
+.spec {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    color: #cccccc;
+    font-size: 12px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.stock {
+    font-size: 12px;
+    color: #5ec27d;
+}
+
+.stock.low {
+    color: #e3a081;
+}
+
+.stock.out {
+    color: #e05555;
+}
+
+.acts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.acts .btn {
+    padding: 10px 8px;
+    font-size: 12px;
+}
+
+/* BENEFICIOS */
+.beneficios {
+    padding: 50px 0;
+}
+
+.why {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.why div {
+    background-color: #191919;
+    border: 1px solid #333333;
+    border-radius: 20px;
+    padding: 22px;
+}
+
+.why em {
+    display: block;
+    margin-bottom: 10px;
+    color: #e3a081;
+    font-size: 22px;
+    font-style: normal;
+}
+
+.why b {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.why p {
+    margin: 0;
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    padding: 48px 0 32px;
+    border-top: 1px solid #333333;
+}
+
+.fg {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 32px;
+}
+
+footer p, footer li {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer h4 {
+    margin: 0 0 10px;
+}
+
+.legal {
+    color: #888888;
+    font-size: 12px;
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+}
+
+/* Botón de WhatsApp */
+.wa {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+
+    width: 56px;
+    height: 56px;
+
+    border-radius: 50%;
+    background-color: #25d366;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 0 20px rgba(37, 211, 102, 0.5);
+
+    z-index: 40;
+}
+
+/* Logo de WhatsApp */
+.wa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* PANTALLAS PEQUEÑAS */
+@media (max-width: 1100px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 820px) {
+    .portada-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalogo-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .why {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fg {
+        grid-template-columns: 1fr;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why {
+        grid-template-columns: 1fr;
+    }
+
+    .wrap {
+        padding: 0 16px;
+    }
+
+    .contenido-portada h1 {
+        font-size: 44px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+}

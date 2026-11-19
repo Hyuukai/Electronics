@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrada Electronics — Laptops y notebooks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav wrap">
+            <a href="#inicio" class="logo">
+                <img src="logo.png" alt="Logo Ferrada Electronics">
+                <strong>Ferrada</strong> <span>Electronics</span>
+            </a>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#contactos">Contactos</a></li>
+                    <li><a href="#politica">Política</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="portada" id="inicio">
+            <div class="wrap portada-grid">
+                <div class="contenido-portada">
+                    <p class="subtitulo">LAPTOPS · NOTEBOOKS </p>
+                    <h1>Ferrada<br>Electronics</h1>
+                    <p class="descripcion">Tecnología que impulsa tu futuro.</p>
+                    <div class="botones">
+                        <a class="btn b1" href="#catalogo">Explorar catálogo</a>
+                        <a class="btn b2" href="#contactos">Consultar ofertas</a>
+                    </div>
+                </div>
+                <div class="portada-foto">
+                    <img src="imagen/portada.jpg" alt="Fotografía destacada de una laptop">
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="catalogo">
+            <div class="wrap">
+                <h2>Catálogo</h2>
+                <p class="sub">Equipos de muestra: precios y stock son datos de demostración.</p>
+                <div class="catalogo-layout">
+                    <!-- MENÚ LATERAL DE FILTROS -->
+                    <aside class="filtros" aria-label="Filtros del catálogo">
+                        <form class="form-filtros" id="form-filtros">
+                            <details open>
+                                <summary>Marca</summary>
+                                <div class="opciones">
+                                    <label><input type="checkbox" name="marca" value="HP"> HP</label>
+                                    <label><input type="checkbox" name="marca" value="Lenovo"> Lenovo</label>
+                                    <label><input type="checkbox" name="marca" value="ThinkPad"> ThinkPad</label>
+                                    <label><input type="checkbox" name="marca" value="ASUS"> ASUS</label>
+                                    <label><input type="checkbox" name="marca" value="Dell"> Dell</label>
+                                </div>
+                            </details>
+
+                            <details open>
+                                <summary>Precio máximo</summary>
+                                <div class="opciones">
+                                    <input type="range" name="precio" min="2000" max="16000" step="500" value="16000" aria-label="Precio máximo">
+                                    <span class="texto-precio">Hasta Bs 16.000</span>
+                                </div>
+                            </details>
+
+                            <details>
+                                <summary>Procesador</summary>
+                                <div class="opciones">
+                                    <label><input type="checkbox" name="procesador" value="Core i5"> Core i5</label>
+                                    <label><input type="checkbox" name="procesador" value="Core i7"> Core i7</label>
+                                    <label><input type="checkbox" name="procesador" value="Ryzen 5"> Ryzen 5</label>
+                                    <label><input type="checkbox" name="procesador" value="Ryzen 7"> Ryzen 7</label>
+                                </div>
+                            </details>
+
+                            <details>
+                                <summary>Memoria RAM</summary>
+                                <div class="opciones">
+                                    <label><input type="checkbox" name="ram" value="8"> 8 GB</label>
+                                    <label><input type="checkbox" name="ram" value="16"> 16 GB</label>
+                                    <label><input type="checkbox" name="ram" value="32"> 32 GB</label>
+                                </div>
+                            </details>
+
+                            <details>
+                                <summary>Almacenamiento</summary>
+                                <div class="opciones">
+                                    <label><input type="checkbox" name="ssd" value="256"> SSD 256 GB</label>
+                                    <label><input type="checkbox" name="ssd" value="512"> SSD 512 GB</label>
+                                    <label><input type="checkbox" name="ssd" value="1024"> SSD 1 TB</label>
+                                </div>
+                            </details>
+
+                            <details open>
+                                <summary>Disponibilidad</summary>
+                                <div class="opciones">
+                                    <label><input type="checkbox" name="stock" value="si"> Solo en stock</label>
+                                </div>
+                            </details>
+
+                            <button type="reset" class="limpiar-filtros">Limpiar filtros</button>
+                        </form>
+                    </aside>
+                    <div class="grid">
+            <!-- HP Pavilion 15-eg3 -->
+            <article class="card" id="p1">
+                <div class="ph">
+                    <img src="hp/HX OMEN_16.webp" alt="HyperX OMEN Gaming Laptop 16z-ap100, 16" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">HP</span>
+                    <h3>HyperX OMEN Gaming Laptop 16z-ap100</h3>
+                    <span class="sku">Código: HP-HX-16Z</span>
+                    <ul class="spec">
+                        <li>⚙ Intel Core i5-1335U</li>
+                        <li>▤ 16 GB RAM</li>
+                        <li>◫ SSD 512 GB</li>
+                        <li>▭ 15.6&quot; FHD IPS</li>
+                    </ul>
+                    <div class="price">Bs 5.290</div>
+                    <div class="stock">14 unidades disponibles</div>
+                    <div class="acts">
+                        <a class="btn b2" href="HyperXomen.html">Detalles</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por HP Pavilion 15-eg3 (HP-PAV-15E3)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+
+         
+            <article class="card" id="p2">
+                <div class="ph">
+                    <img src="imagen/hp-elitebook.jpg" alt="HP EliteBook 840 G10" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">HP</span>
+                    <h3>EliteBook 840 G10</h3>
+                    <span class="sku">Código: HP-EB-840G10</span>
+                    <ul class="spec">
+                        <li>⚙ Intel Core i7-1355U</li>
+                        <li>▤ 32 GB RAM</li>
+                        <li>◫ SSD 1 TB</li>
+                        <li>▭ 14&quot; WUXGA IPS</li>
+                    </ul>
+                    <div class="price">Bs 11.800</div>
+                    <div class="stock low">Últimas 5 unidades</div>
+                    <div class="acts">
+                        <a class="btn b2" href="#contactos">Consultar</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por HP EliteBook 840 G10 (HP-EB-840G10)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" id="p3">
+                <div class="ph">
+                    <img src="imagen/lenovo-ideapad.jpg" alt="Lenovo IdeaPad Slim 3" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">Lenovo</span>
+                    <h3>IdeaPad Slim 3</h3>
+                    <span class="sku">Código: LEN-IP3-15</span>
+                    <ul class="spec">
+                        <li>⚙ AMD Ryzen 5 7520U</li>
+                        <li>▤ 8 GB RAM</li>
+                        <li>◫ SSD 256 GB</li>
+                        <li>▭ 15.6&quot; FHD</li>
+                    </ul>
+                    <div class="price">Bs 3.290</div>
+                    <div class="stock">22 unidades disponibles</div>
+                    <div class="acts">
+                        <a class="btn b2" href="#contactos">Detalles</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por Lenovo IdeaPad Slim 3 (LEN-IP3-15)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+
+        
+            <article class="card" id="p4">
+                <div class="ph">
+                    <img src="imagen/lenovo-legion.jpg" alt="Lenovo Legion 5 15ARH" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">Lenovo</span>
+                    <h3>Legion 5 15ARH</h3>
+                    <span class="sku">Código: LEN-LEG5-15</span>
+                    <ul class="spec">
+                        <li>⚙ AMD Ryzen 7 7735HS</li>
+                        <li>▤ 16 GB RAM</li>
+                        <li>◫ SSD 512 GB</li>
+                        <li>▭ 15.6&quot; FHD 144 Hz</li>
+                    </ul>
+                    <div class="price">Bs 9.490</div>
+                    <div class="stock low">Últimas 3 unidades</div>
+                    <div class="acts">
+                        <a class="btn b2" href="#contactos">Consultar</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por Lenovo Legion 5 15ARH (LEN-LEG5-15)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+
+         
+            <article class="card" id="p5">
+                <div class="ph">
+                    <img src="imagen/thinkpad-e14.jpg" alt="ThinkPad ThinkPad E14 Gen 5" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">ThinkPad</span>
+                    <h3>ThinkPad E14 Gen 5</h3>
+                    <span class="sku">Código: TP-E14G5</span>
+                    <ul class="spec">
+                        <li>⚙ Intel Core i5-1335U</li>
+                        <li>▤ 16 GB RAM</li>
+                        <li>◫ SSD 512 GB</li>
+                        <li>▭ 14&quot; WUXGA IPS</li>
+                    </ul>
+                    <div class="price">Bs 6.890</div>
+                    <div class="stock">9 unidades disponibles</div>
+                    <div class="acts">
+                        <a class="btn b2" href="#contactos">Consultar</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por ThinkPad ThinkPad E14 Gen 5 (TP-E14G5)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+
+           
+            <article class="card" id="p6">
+                <div class="ph">
+                    <img src="imagen/thinkpad-x1.jpg" alt="ThinkPad ThinkPad X1 Carbon Gen 11" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">ThinkPad</span>
+                    <h3>ThinkPad X1 Carbon Gen 11</h3>
+                    <span class="sku">Código: TP-X1C-G11</span>
+                    <ul class="spec">
+                        <li>⚙ Intel Core i7-1365U</li>
+                        <li>▤ 32 GB RAM</li>
+                        <li>◫ SSD 1 TB</li>
+                        <li>▭ 14&quot; 2.8K OLED</li>
+                    </ul>
+                    <div class="price">Bs 15.900</div>
+                    <div class="stock low">Últimas 2 unidades</div>
+                    <div class="acts">
+                        <a class="btn b2" href="#contactos">Consultar</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por ThinkPad ThinkPad X1 Carbon Gen 11 (TP-X1C-G11)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+
+            
+            <article class="card" id="p7">
+                <div class="ph">
+                    <img src="imagen/asus-vivobook.jpg" alt="ASUS VivoBook 15 X1504" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">ASUS</span>
+                    <h3>VivoBook 15 X1504</h3>
+                    <span class="sku">Código: ASU-VB15-X1504</span>
+                    <ul class="spec">
+                        <li>⚙ Intel Core i5-1235U</li>
+                        <li>▤ 8 GB RAM</li>
+                        <li>◫ SSD 512 GB</li>
+                        <li>▭ 15.6&quot; FHD OLED</li>
+                    </ul>
+                    <div class="price">Bs 4.590</div>
+                    <div class="stock out">Agotado</div>
+                    <div class="acts">
+                        <a class="btn b2" href="#contactos">Consultar</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por ASUS VivoBook 15 X1504 (ASU-VB15-X1504)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+
+           
+            <article class="card" id="p8">
+                <div class="ph">
+                    <img src="imagen/asus-rog.jpg" alt="ASUS ROG Zephyrus G14" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">ASUS</span>
+                    <h3>ROG Zephyrus G14</h3>
+                    <span class="sku">Código: ASU-ROG-G14</span>
+                    <ul class="spec">
+                        <li>⚙ AMD Ryzen 7 8845HS</li>
+                        <li>▤ 16 GB RAM</li>
+                        <li>◫ SSD 1 TB</li>
+                        <li>▭ 14&quot; 2.8K OLED 120 Hz</li>
+                    </ul>
+                    <div class="price">Bs 14.200</div>
+                    <div class="stock low">Últimas 4 unidades</div>
+                    <div class="acts">
+                        <a class="btn b2" href="#contactos">Consultar</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por ASUS ROG Zephyrus G14 (ASU-ROG-G14)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+
+          
+            <article class="card" id="p9">
+                <div class="ph">
+                    <img src="imagen/dell-inspiron.jpg" alt="Dell Inspiron 15 3530" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">Dell</span>
+                    <h3>Inspiron 15 3530</h3>
+                    <span class="sku">Código: DEL-INS-3530</span>
+                    <ul class="spec">
+                        <li>⚙ Intel Core i5-1335U</li>
+                        <li>▤ 8 GB RAM</li>
+                        <li>◫ SSD 256 GB</li>
+                        <li>▭ 15.6&quot; FHD 120 Hz</li>
+                    </ul>
+                    <div class="price">Bs 4.190</div>
+                    <div class="stock">11 unidades disponibles</div>
+                    <div class="acts">
+                        <a class="btn b2" href="#contactos">Consultar</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por Dell Inspiron 15 3530 (DEL-INS-3530)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+
+           
+            <article class="card" id="p10">
+                <div class="ph">
+                    <img src="imagen/dell-xps.jpg" alt="Dell XPS 15 9530" loading="lazy">
+                </div>
+                <div class="in">
+                    <span class="brand">Dell</span>
+                    <h3>XPS 15 9530</h3>
+                    <span class="sku">Código: DEL-XPS-9530</span>
+                    <ul class="spec">
+                        <li>⚙ Intel Core i7-13700H</li>
+                        <li>▤ 32 GB RAM</li>
+                        <li>◫ SSD 1 TB</li>
+                        <li>▭ 15.6&quot; 3.5K OLED</li>
+                    </ul>
+                    <div class="price">Bs 15.500</div>
+                    <div class="stock">6 unidades disponibles</div>
+                    <div class="acts">
+                        <a class="btn b2" href="#contactos">Consultar</a>
+                        <a class="btn b1" href="https://wa.me/59170000000?text=Hola, quiero consultar por Dell XPS 15 9530 (DEL-XPS-9530)" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                    </div>
+                </div>
+            </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="beneficios">
+            <div class="wrap why">
+                <div><b>Calidad garantizada</b><p>Equipos originales con garantía del fabricante.</p></div>
+                <div><b>Experiencia técnica</b><p>Te asesoramos según tu trabajo o estudio.</p></div>
+                <div><b>Compra segura</b><p>Confirmamos tu pedido y stock antes del pago.</p></div>
+                <div><b>Soporte cercano</b><p>Atención directa por WhatsApp.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="fg">
+                <div>
+                    <a href="#inicio" class="logo">
+                        <img src="logo.png" alt="Logo Ferrada Electronics">
+                        <strong>Ferrada</strong> <span>Electronics</span>
+                    </a>
+                    <p>Tecnología que impulsa tu futuro.</p>
+                </div>
+                <div id="contactos">
+                    <h4>Contactos</h4>
+                    <ul>
+                        <li>La Paz, Bolivia</li>
+                        <li>WhatsApp: +591 700 00000 (ejemplo)</li>
+                        <li>ventas@ferradaelectronics.bo (ejemplo)</li>
+                    </ul>
+                </div>
+                <div id="politica">
+                    <h4>Política</h4>
+                    <ul>
+                        <li>Términos y condiciones</li>
+                        <li>Política de privacidad</li>
+                        <li>Garantía y devoluciones</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="legal">© 2026 Ferrada Electronics. Los productos, precios y stock mostrados son datos de muestra.</div>
+        </div>
+    </footer>
+
+   <a class="wa"
+   href="https://wa.me/59170000000"
+   target="_blank"
+   rel="noopener"
+   aria-label="WhatsApp">
+    <img src="WhatsApp.svg" alt="WhatsApp">
+</a>
+</body>
+</html>
