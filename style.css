@@ -1,4 +1,4 @@
-/* ESTRUCTURA GENERAL */
+
 * {
     box-sizing: border-box;
 }
@@ -10,7 +10,7 @@ html {
 body {
     margin: 0;
     background-color: #000000;
-    color: #ffffff;
+    color: #eeecec;
     font-family: Arial, sans-serif;
     line-height: 1.5;
 }
@@ -18,20 +18,19 @@ body {
 a {
     color: inherit;
     text-decoration: none;
+    
 }
 
 .wrap {
     width: 100%;
     max-width: 1280px;
     margin: 0 auto;
-    padding: 0 24px;
+    
 }
-
-/* BARRA DE NAVEGACIÓN */
 header {
-    background-color: #111111;
-    border: 1px solid #333333;
-    border-radius: 20px;
+    background-color: #00000042; 
+    border: 1px solid #acacac00;
+    border-radius: 10px;
     margin: 12px 16px 0;
     position: sticky;
     top: 12px;
@@ -70,7 +69,7 @@ header .wrap {
 }
 
 .logo span {
-    color: #aaaaaa;
+    color: #C9A227;
 }
 
 nav ul {
@@ -94,23 +93,51 @@ nav a:hover {
     background-color: #292929;
 }
 
-/* PORTADA */
 .portada {
+    position: relative;
+    min-height: 560px;
     padding: 72px 0 56px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.98) 0%,
+            rgba(0, 0, 0, 0.90) 30%,
+            rgba(0, 0, 0, 0.60) 55%,
+            rgba(0, 0, 0, 0.10) 100%
+        ),
+        url("portada.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
+
 .portada-grid {
-    display: grid;
-    grid-template-columns: 1.05fr 1fr;
-    align-items: center;
-    gap: 40px;
+    display: block;
+    width: 100%;
     min-height: 410px;
+    position: relative;
+    z-index: 1;
+}
+
+
+.contenido-portada {
+    max-width: 550px;
+    padding: 20px 0;
+    position: relative;
+    z-index: 2;
 }
 
 .subtitulo {
     font-size: 13px;
     font-weight: bold;
-    color: #e3a081;
+    color: #f5e72a;
     letter-spacing: 2px;
 }
 
@@ -143,7 +170,6 @@ nav a:hover {
     border-radius: 30px;
     cursor: pointer;
 }
-
 .b1 {
     background-color: #ffffff;
     color: #000000;
@@ -169,7 +195,7 @@ nav a:hover {
     object-fit: contain;
 }
 
-/* CATÁLOGO */
+
 #catalogo {
     padding: 56px 0;
 }
@@ -191,7 +217,7 @@ h2 {
     align-items: start;
 }
 
-/* MENÚ LATERAL DE FILTROS */
+
 .filtros {
     background-color: #191919;
     border: 1px solid #333333;
@@ -289,14 +315,14 @@ h2 {
     background-color: #353535;
 }
 
-/* GRID: TRES PRODUCTOS POR FILA */
+
 .grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
 }
 
-/* TARJETAS */
+
 .card {
     background-color: #191919;
     border: 1px solid #333333;
@@ -306,7 +332,7 @@ h2 {
     flex-direction: column;
 }
 
-/* MARCO DE LA FOTO Y LÍNEA DIVISORIA */
+
 .ph {
     width: 100%;
     height: 220px;
@@ -325,7 +351,8 @@ h2 {
     display: block;
 }
 
-/* ESPECIFICACIONES Y PRECIO */
+
+
 .in {
     padding: 18px;
     display: flex;
@@ -393,7 +420,7 @@ h2 {
     font-size: 12px;
 }
 
-/* BENEFICIOS */
+
 .beneficios {
     padding: 50px 0;
 }
@@ -430,7 +457,7 @@ h2 {
     font-size: 14px;
 }
 
-/* PIE DE PÁGINA */
+
 footer {
     padding: 48px 0 32px;
     border-top: 1px solid #333333;
@@ -464,7 +491,7 @@ footer h4 {
     border-top: 1px solid #333333;
 }
 
-/* Botón de WhatsApp */
+
 .wa {
     position: fixed;
     right: 25px;
@@ -484,15 +511,12 @@ footer h4 {
 
     z-index: 40;
 }
-
-/* Logo de WhatsApp */
 .wa img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
-/* PANTALLAS PEQUEÑAS */
 @media (max-width: 1100px) {
     .grid {
         grid-template-columns: repeat(2, 1fr);
@@ -542,4 +566,69 @@ footer h4 {
     nav ul {
         flex-wrap: wrap;
     }
+}
+
+#catalogo .grid .card[hidden] {
+    display: none !important;
+}
+.ph-placeholder {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #191919;
+    color: #888888;
+
+    font-size: 13px;
+    text-align: center;
+
+    border-radius: 12px;
+}
+
+.opciones input[type="range"] {
+    width: 100%;
+    accent-color: #e3a081;
+    cursor: pointer;
+}
+.texto-precio {
+    color: #cccccc;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+.card {
+    min-width: 0;
+}
+
+.card h3,
+.card .sku {
+    overflow-wrap: break-word;
+}
+
+/
+.card {
+    transition: border-color 0.2s ease;
+}
+
+.card:hover {
+    border-color: #e3a081;
+}
+
+.opciones input[type="range"] {
+    accent-color: #e3a081;
+}
+
+
+.sin-resultados {
+    grid-column: 1 / -1;
+    padding: 35px 20px;
+    text-align: center;
+    color: #aaaaaa;
+    background-color: #191919;
+    border: 1px solid #333333;
+    border-radius: 20px;
 }
